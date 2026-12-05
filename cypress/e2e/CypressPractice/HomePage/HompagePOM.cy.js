@@ -6,7 +6,7 @@ describe('Coffee Shop Login', () => {
   cy.visit('https://www.qavicola.com/cypress/login')
    })
 
-    it('Verify the right username and password opens account', () => {
+    it('Verify the Right username and password opens account', () => {
     const loginPage = new LoginPage()
     loginPage.Login('apostolostv3@gmail.com', 'Olayinka1')
     cy.contains('Log out').should('be.visible')
