@@ -3,8 +3,7 @@ name: Weekly Cypress Automation
 
 on:
   schedule:
-    # Every Sunday at 09:00 Estonia time
-     - cron: '5 21 * * 0'
+    - cron: '10 21 * * 0'
       timezone: 'Europe/Tallinn'
 
   # Allows you to run the tests manually
