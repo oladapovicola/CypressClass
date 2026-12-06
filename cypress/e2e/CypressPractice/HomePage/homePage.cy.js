@@ -15,7 +15,7 @@ describe('example to-do app', () => {
   })
 
 
-  it('Verify wrong combination of username and password', () => {
+  it('Verify Wrong combination of username and password', () => {
     
     cy.get('[name="login-emails"]').type('apostolostv2@gmail.com')
     cy.get('#login-password').type('Olayinka11')
